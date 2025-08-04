@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Pytest
+.pytest_cache/
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
